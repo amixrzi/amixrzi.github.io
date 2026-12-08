@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amixrzi.github.io/sitemap.xml

@@ -1,0 +1,26 @@
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Local environment
+*.local
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+
+# TypeScript build cache
+*.tsbuildinfo
